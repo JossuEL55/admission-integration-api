@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+
+Credentials/
+
+appsettings.Development.json
+
+*.user
+*.suo
