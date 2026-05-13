@@ -5,6 +5,7 @@ obj/
 Credentials/
 
 appsettings.Development.json
+appsettings.json
 
 *.user
 *.suo
